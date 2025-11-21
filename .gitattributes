@@ -1,0 +1,7 @@
+* text=auto
+*.bmp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+.vscode/* text eol=crlf
+platformio.ini text eol=crlf

@@ -5,8 +5,8 @@
 #include "NoBlockTimer.h"
 #include "POV_pattern.h"
 
-#define DATA_PIN 13
-#define CLOCK_PIN 14
+#define DATA_PIN 11
+#define CLOCK_PIN 12
 #define NUM_LEDS 32
 #define MAX_BRIGHTNESS 70       // 255 is maximum value
 #define NUM_BRIGHTNESS_LEVELS 4 // Macro used in cycleBrightness()
